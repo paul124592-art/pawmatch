@@ -8,6 +8,7 @@ export const BREEDS = [
   {
     id: 'labrador',
     name: 'Labrador Retriever',
+    slug: 'labrador-retriever',
     size: 'Large',
     weight: '55–80 lb',
     energy: 4, shedding: 4, barking: 2, trainability: 5, kidFriendly: 5,
@@ -21,6 +22,7 @@ export const BREEDS = [
   {
     id: 'golden',
     name: 'Golden Retriever',
+    slug: 'golden-retriever',
     size: 'Large',
     weight: '55–75 lb',
     energy: 4, shedding: 4, barking: 2, trainability: 5, kidFriendly: 5,
@@ -34,6 +36,7 @@ export const BREEDS = [
   {
     id: 'french-bulldog',
     name: 'French Bulldog',
+    slug: 'french-bulldog',
     size: 'Small',
     weight: '18–28 lb',
     energy: 2, shedding: 2, barking: 1, trainability: 3, kidFriendly: 4,
@@ -47,6 +50,7 @@ export const BREEDS = [
   {
     id: 'german-shepherd',
     name: 'German Shepherd',
+    slug: 'german-shepherd',
     size: 'Large',
     weight: '50–90 lb',
     energy: 5, shedding: 5, barking: 3, trainability: 5, kidFriendly: 4,
@@ -60,6 +64,7 @@ export const BREEDS = [
   {
     id: 'poodle-standard',
     name: 'Poodle (Standard)',
+    slug: 'poodle-standard',
     size: 'Large',
     weight: '40–70 lb',
     energy: 4, shedding: 1, barking: 2, trainability: 5, kidFriendly: 4,
@@ -73,6 +78,7 @@ export const BREEDS = [
   {
     id: 'poodle-miniature',
     name: 'Poodle (Miniature)',
+    slug: 'poodle-miniature',
     size: 'Small',
     weight: '10–15 lb',
     energy: 4, shedding: 1, barking: 3, trainability: 5, kidFriendly: 4,
@@ -86,6 +92,7 @@ export const BREEDS = [
   {
     id: 'beagle',
     name: 'Beagle',
+    slug: 'beagle',
     size: 'Medium',
     weight: '20–25 lb',
     energy: 4, shedding: 3, barking: 4, trainability: 3, kidFriendly: 5,
@@ -99,6 +106,7 @@ export const BREEDS = [
   {
     id: 'bulldog',
     name: 'Bulldog',
+    slug: 'bulldog',
     size: 'Medium',
     weight: '40–50 lb',
     energy: 2, shedding: 3, barking: 1, trainability: 2, kidFriendly: 4,
@@ -112,6 +120,7 @@ export const BREEDS = [
   {
     id: 'rottweiler',
     name: 'Rottweiler',
+    slug: 'rottweiler',
     size: 'Large',
     weight: '80–135 lb',
     energy: 4, shedding: 3, barking: 2, trainability: 4, kidFriendly: 3,
@@ -125,6 +134,7 @@ export const BREEDS = [
   {
     id: 'gsp',
     name: 'German Shorthaired Pointer',
+    slug: 'german-shorthaired-pointer',
     size: 'Large',
     weight: '45–70 lb',
     energy: 5, shedding: 3, barking: 2, trainability: 4, kidFriendly: 4,
@@ -138,6 +148,7 @@ export const BREEDS = [
   {
     id: 'dachshund',
     name: 'Dachshund',
+    slug: 'dachshund',
     size: 'Small',
     weight: '16–32 lb',
     energy: 3, shedding: 2, barking: 4, trainability: 3, kidFriendly: 3,
@@ -151,6 +162,7 @@ export const BREEDS = [
   {
     id: 'corgi',
     name: 'Pembroke Welsh Corgi',
+    slug: 'pembroke-welsh-corgi',
     size: 'Medium',
     weight: '25–30 lb',
     energy: 4, shedding: 5, barking: 4, trainability: 4, kidFriendly: 4,
@@ -164,6 +176,7 @@ export const BREEDS = [
   {
     id: 'aussie',
     name: 'Australian Shepherd',
+    slug: 'australian-shepherd',
     size: 'Medium',
     weight: '40–65 lb',
     energy: 5, shedding: 4, barking: 3, trainability: 5, kidFriendly: 4,
@@ -177,6 +190,7 @@ export const BREEDS = [
   {
     id: 'yorkie',
     name: 'Yorkshire Terrier',
+    slug: 'yorkshire-terrier',
     size: 'Small',
     weight: '4–7 lb',
     energy: 3, shedding: 1, barking: 4, trainability: 3, kidFriendly: 2,
@@ -190,6 +204,7 @@ export const BREEDS = [
   {
     id: 'boxer',
     name: 'Boxer',
+    slug: 'boxer',
     size: 'Large',
     weight: '50–80 lb',
     energy: 5, shedding: 3, barking: 2, trainability: 4, kidFriendly: 5,
@@ -203,6 +218,7 @@ export const BREEDS = [
   {
     id: 'great-dane',
     name: 'Great Dane',
+    slug: 'great-dane',
     size: 'Large',
     weight: '110–175 lb',
     energy: 3, shedding: 3, barking: 1, trainability: 3, kidFriendly: 4,
@@ -216,6 +232,7 @@ export const BREEDS = [
   {
     id: 'husky',
     name: 'Siberian Husky',
+    slug: 'siberian-husky',
     size: 'Large',
     weight: '35–60 lb',
     energy: 5, shedding: 5, barking: 2, trainability: 2, kidFriendly: 4,
@@ -229,6 +246,7 @@ export const BREEDS = [
   {
     id: 'cavalier',
     name: 'Cavalier King Charles Spaniel',
+    slug: 'cavalier-king-charles-spaniel',
     size: 'Small',
     weight: '13–18 lb',
     energy: 3, shedding: 3, barking: 1, trainability: 4, kidFriendly: 5,
@@ -242,6 +260,7 @@ export const BREEDS = [
   {
     id: 'doberman',
     name: 'Doberman Pinscher',
+    slug: 'doberman-pinscher',
     size: 'Large',
     weight: '60–100 lb',
     energy: 4, shedding: 3, barking: 3, trainability: 5, kidFriendly: 3,
@@ -255,6 +274,7 @@ export const BREEDS = [
   {
     id: 'shih-tzu',
     name: 'Shih Tzu',
+    slug: 'shih-tzu',
     size: 'Small',
     weight: '9–16 lb',
     energy: 2, shedding: 1, barking: 2, trainability: 3, kidFriendly: 4,
@@ -268,6 +288,7 @@ export const BREEDS = [
   {
     id: 'schnauzer-mini',
     name: 'Miniature Schnauzer',
+    slug: 'miniature-schnauzer',
     size: 'Small',
     weight: '11–20 lb',
     energy: 4, shedding: 1, barking: 4, trainability: 4, kidFriendly: 4,
@@ -281,6 +302,7 @@ export const BREEDS = [
   {
     id: 'border-collie',
     name: 'Border Collie',
+    slug: 'border-collie',
     size: 'Medium',
     weight: '30–55 lb',
     energy: 5, shedding: 4, barking: 3, trainability: 5, kidFriendly: 3,
@@ -294,6 +316,7 @@ export const BREEDS = [
   {
     id: 'pug',
     name: 'Pug',
+    slug: 'pug',
     size: 'Small',
     weight: '14–18 lb',
     energy: 2, shedding: 4, barking: 1, trainability: 3, kidFriendly: 5,
@@ -307,6 +330,7 @@ export const BREEDS = [
   {
     id: 'chihuahua',
     name: 'Chihuahua',
+    slug: 'chihuahua',
     size: 'Small',
     weight: '2–6 lb',
     energy: 3, shedding: 2, barking: 5, trainability: 3, kidFriendly: 2,
@@ -320,6 +344,7 @@ export const BREEDS = [
   {
     id: 'pomeranian',
     name: 'Pomeranian',
+    slug: 'pomeranian',
     size: 'Small',
     weight: '3–7 lb',
     energy: 3, shedding: 3, barking: 5, trainability: 3, kidFriendly: 3,
@@ -333,6 +358,7 @@ export const BREEDS = [
   {
     id: 'maltese',
     name: 'Maltese',
+    slug: 'maltese',
     size: 'Small',
     weight: '4–7 lb',
     energy: 2, shedding: 1, barking: 3, trainability: 3, kidFriendly: 3,
@@ -346,6 +372,7 @@ export const BREEDS = [
   {
     id: 'bichon',
     name: 'Bichon Frise',
+    slug: 'bichon-frise',
     size: 'Small',
     weight: '12–18 lb',
     energy: 3, shedding: 1, barking: 2, trainability: 4, kidFriendly: 5,
@@ -359,6 +386,7 @@ export const BREEDS = [
   {
     id: 'cocker',
     name: 'Cocker Spaniel',
+    slug: 'cocker-spaniel',
     size: 'Medium',
     weight: '20–30 lb',
     energy: 4, shedding: 4, barking: 3, trainability: 4, kidFriendly: 5,
@@ -372,6 +400,7 @@ export const BREEDS = [
   {
     id: 'bernese',
     name: 'Bernese Mountain Dog',
+    slug: 'bernese-mountain-dog',
     size: 'Large',
     weight: '70–115 lb',
     energy: 3, shedding: 4, barking: 2, trainability: 4, kidFriendly: 5,
@@ -385,6 +414,7 @@ export const BREEDS = [
   {
     id: 'vizsla',
     name: 'Vizsla',
+    slug: 'vizsla',
     size: 'Large',
     weight: '45–60 lb',
     energy: 5, shedding: 2, barking: 2, trainability: 4, kidFriendly: 4,
@@ -398,6 +428,7 @@ export const BREEDS = [
   {
     id: 'whippet',
     name: 'Whippet',
+    slug: 'whippet',
     size: 'Medium',
     weight: '25–40 lb',
     energy: 3, shedding: 2, barking: 1, trainability: 3, kidFriendly: 4,
@@ -411,6 +442,7 @@ export const BREEDS = [
   {
     id: 'shiba',
     name: 'Shiba Inu',
+    slug: 'shiba-inu',
     size: 'Medium',
     weight: '17–23 lb',
     energy: 3, shedding: 4, barking: 2, trainability: 2, kidFriendly: 2,
@@ -424,6 +456,7 @@ export const BREEDS = [
   {
     id: 'boston',
     name: 'Boston Terrier',
+    slug: 'boston-terrier',
     size: 'Small',
     weight: '12–25 lb',
     energy: 3, shedding: 2, barking: 2, trainability: 4, kidFriendly: 5,
@@ -437,6 +470,7 @@ export const BREEDS = [
   {
     id: 'havanese',
     name: 'Havanese',
+    slug: 'havanese',
     size: 'Small',
     weight: '7–13 lb',
     energy: 3, shedding: 1, barking: 1, trainability: 4, kidFriendly: 5,
@@ -450,6 +484,7 @@ export const BREEDS = [
   {
     id: 'sheltie',
     name: 'Shetland Sheepdog',
+    slug: 'shetland-sheepdog',
     size: 'Medium',
     weight: '15–25 lb',
     energy: 4, shedding: 5, barking: 4, trainability: 5, kidFriendly: 4,
@@ -463,6 +498,7 @@ export const BREEDS = [
   {
     id: 'akita',
     name: 'Akita',
+    slug: 'akita',
     size: 'Large',
     weight: '70–130 lb',
     energy: 3, shedding: 4, barking: 2, trainability: 3, kidFriendly: 2,
@@ -476,6 +512,7 @@ export const BREEDS = [
   {
     id: 'malamute',
     name: 'Alaskan Malamute',
+    slug: 'alaskan-malamute',
     size: 'Large',
     weight: '75–100 lb',
     energy: 4, shedding: 5, barking: 2, trainability: 3, kidFriendly: 3,
@@ -489,6 +526,7 @@ export const BREEDS = [
   {
     id: 'saint-bernard',
     name: 'Saint Bernard',
+    slug: 'saint-bernard',
     size: 'Large',
     weight: '120–180 lb',
     energy: 2, shedding: 4, barking: 2, trainability: 3, kidFriendly: 5,
@@ -502,6 +540,7 @@ export const BREEDS = [
   {
     id: 'newfoundland',
     name: 'Newfoundland',
+    slug: 'newfoundland',
     size: 'Large',
     weight: '100–150 lb',
     energy: 2, shedding: 4, barking: 1, trainability: 4, kidFriendly: 5,
@@ -515,6 +554,7 @@ export const BREEDS = [
   {
     id: 'dalmatian',
     name: 'Dalmatian',
+    slug: 'dalmatian',
     size: 'Large',
     weight: '45–70 lb',
     energy: 5, shedding: 4, barking: 3, trainability: 3, kidFriendly: 3,
@@ -528,6 +568,7 @@ export const BREEDS = [
   {
     id: 'jack-russell',
     name: 'Jack Russell Terrier',
+    slug: 'jack-russell-terrier',
     size: 'Small',
     weight: '13–17 lb',
     energy: 5, shedding: 3, barking: 4, trainability: 4, kidFriendly: 3,
@@ -541,6 +582,7 @@ export const BREEDS = [
   {
     id: 'cattle-dog',
     name: 'Australian Cattle Dog',
+    slug: 'australian-cattle-dog',
     size: 'Medium',
     weight: '35–50 lb',
     energy: 5, shedding: 4, barking: 3, trainability: 4, kidFriendly: 3,
@@ -554,6 +596,7 @@ export const BREEDS = [
   {
     id: 'springer',
     name: 'English Springer Spaniel',
+    slug: 'english-springer-spaniel',
     size: 'Medium',
     weight: '40–50 lb',
     energy: 4, shedding: 4, barking: 3, trainability: 5, kidFriendly: 5,
@@ -567,6 +610,7 @@ export const BREEDS = [
   {
     id: 'greyhound',
     name: 'Greyhound',
+    slug: 'greyhound',
     size: 'Large',
     weight: '60–70 lb',
     energy: 2, shedding: 2, barking: 1, trainability: 3, kidFriendly: 3,
@@ -580,6 +624,7 @@ export const BREEDS = [
   {
     id: 'samoyed',
     name: 'Samoyed',
+    slug: 'samoyed',
     size: 'Large',
     weight: '35–65 lb',
     energy: 4, shedding: 5, barking: 3, trainability: 4, kidFriendly: 4,
@@ -593,6 +638,7 @@ export const BREEDS = [
   {
     id: 'weimaraner',
     name: 'Weimaraner',
+    slug: 'weimaraner',
     size: 'Large',
     weight: '55–90 lb',
     energy: 5, shedding: 2, barking: 2, trainability: 4, kidFriendly: 3,
@@ -606,6 +652,7 @@ export const BREEDS = [
   {
     id: 'malinois',
     name: 'Belgian Malinois',
+    slug: 'belgian-malinois',
     size: 'Large',
     weight: '40–80 lb',
     energy: 5, shedding: 4, barking: 3, trainability: 5, kidFriendly: 2,
@@ -619,6 +666,7 @@ export const BREEDS = [
   {
     id: 'mixed',
     name: 'Mixed Breed (Rescue)',
+    slug: 'mixed-breed-rescue',
     size: 'Medium',
     weight: 'Varies',
     energy: 3, shedding: 3, barking: 3, trainability: 3, kidFriendly: 4,

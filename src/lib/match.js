@@ -146,7 +146,8 @@ export function traitLabel(trait, value) {
     otherPets: ['Prefers alone', 'Cautious', 'Okay', 'Good', 'Loves company'],
     firstTime: ['Experts only', 'Experienced', 'Some experience', 'Good', 'Great first dog'],
   }
-  const scale = scales[trait]
+  const key = Object.keys(scales).find((k) => k.toLowerCase() === String(trait).toLowerCase())
+  const scale = key ? scales[key] : undefined
   if (!scale) return String(value)
   return scale[Math.max(0, Math.min(4, value - 1))]
 }
